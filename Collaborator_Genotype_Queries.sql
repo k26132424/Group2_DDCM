@@ -38,7 +38,7 @@ WHERE LOWER(TRIM(gene_symbol)) IN (
     'nat8f5',
     'tango6',
     'htr1d',
-    '4931406c07rik'
+    '4931406c07rik',
     'ppp3ca'
 )
 ORDER BY gene_symbol;
@@ -435,7 +435,7 @@ WHERE LOWER(TRIM(DB_object_symbol)) IN (
     '4931406c07rik',
     'htr1d',
     'nat8f5',
-    'tango6'
+    'tango6',
     'ppp3ca'
 )
 
